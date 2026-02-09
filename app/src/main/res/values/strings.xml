@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">QuizGame</string>
+    <string name="next">Next</string>
+    <string name="option1">Option 1</string>
+    <string name="option2">Option 2</string>
+    <string name="option3">Option 3</string>
+    <string name="option4">Option 4</string>
+    <string name="question_placeholder">Question</string>
+</resources>
